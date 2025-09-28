@@ -1,0 +1,11 @@
+CustomerID,Age,Tenure,MonthlyCharges,TotalCharges,Gender,InternetService,Contract,PaymentMethod,Churn
+1,45,36,89.90,3236.40,Male,Fiber optic,Month-to-month,Credit card,0
+2,32,12,56.95,683.40,Female,DSL,One year,Bank transfer,0
+3,28,6,105.50,633.00,Male,Fiber optic,Month-to-month,Electronic check,1
+4,57,48,95.45,4581.60,Female,Fiber optic,Two year,Bank transfer,0
+5,39,24,73.20,1756.80,Male,DSL,One year,Credit card,0
+6,25,3,110.15,330.45,Female,Fiber optic,Month-to-month,Electronic check,1
+7,52,60,82.75,4965.00,Male,DSL,Two year,Bank transfer,0
+8,35,18,98.40,1771.20,Female,Fiber optic,One year,Credit card,0
+9,43,9,115.25,1037.25,Male,Fiber optic,Month-to-month,Electronic check,1
+10,48,42,79.85,3353.70,Female,DSL,Two year,Bank transfer,0
